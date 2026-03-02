@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Merriweather", serif;
+  }
+  
+  body {
+    background: #fff;
+    color: #000;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #000;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: white;
+    z-index: 1000;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+  }
+
+  header.hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: black;
+  }
+
+  nav ul li a.active {
+    font-weight: bold;
+  }
+  
+  .banner {
+    height: 70vh;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    transition: height 0.3s ease-in-out;
+  }
+  
+  .bannermuffin {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .descricao {
+    padding: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .descricao h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .descricao p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  
+  .localizacao {
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .localizacao h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .mapa-container {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #000;
+  }
+  

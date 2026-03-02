@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Merriweather", serif;
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #000;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: white;
+  z-index: 100;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+nav ul li a.active {
+  font-weight: bold;
+}
+
+.banner {
+    margin: 100px 40px 40px 200px; /* margin top e laterais */
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  }
+  
+  .bannermuffin {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 24px;
+  }
+  
+
+main {
+  padding: 40px;
+  margin-left: 200px;
+}
+
+.side-menu {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  width: 180px;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+  background: white;
+  height: 100%;
+  z-index: 50;
+}
+
+.side-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-menu ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.products-section {
+  margin-bottom: 60px;
+}
+
+.products-section h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  text-align: center;
+}
+
+.product {
+    background: #fdf9f6;
+    padding: 20px;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+  }
+  
+  .product img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    background: #f3f3f3;
+    margin-bottom: 15px;
+  }
+  
+  .product h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 8px;
+  }
+  
+  .product .price {
+    font-size: 16px;
+    color: #555;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+  
+  .buy-button {
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .buy-button:hover {
+    background-color: #333;
+  }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #000;
+  margin-left: 200px;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MuffinPuff | Contato</title>
+    <link rel="stylesheet" href="contato.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>MuffinPuff</h1>
+      <nav>
+        <ul>
+          <li><a href="../index/index.html">HOME</a></li>
+          <li><a href="../loja/loja.html">SOBRE NÓS</a></li>
+          <li><a href="../muffin/muffin.html">MUFFIN</a></li>
+          <li><a class="active" href="./contato.html">CONTATO</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="banner">
+      <img
+        src="assets/Contato.svg"
+        alt="Banner MuffinPuff"
+        class="bannermuffin"
+      />
+    </section>
+
+    <main>
+      <section class="historia">
+        <h2>Nossa história</h2>
+        <p>
+          O MuffinPuff nasceu do amor por muffins e momentos doces. Começamos em
+          uma pequena cozinha, com receitas testadas e aprovadas por amigos e
+          familiares. Hoje, levamos carinho em cada fornada, mantendo o toque
+          artesanal que faz toda a diferença. 💖
+        </p>
+      </section>
+
+      <section class="formulario">
+        <h2>Entre em contato</h2>
+        <form
+          action="https://formsubmit.co/laraantunesdelimaa@gmail.com"
+          method="POST"
+        >
+          <input type="text" name="name" required placeholder="Seu nome" />
+          <input type="email" name="email" required placeholder="Seu email" />
+          <textarea
+            name="message"
+            required
+            placeholder="Sua mensagem"
+          ></textarea>
+
+          <!-- Redireciona para a página de obrigado -->
+          <input type="hidden" name="_next" value="../obrigado/obrigado.html" />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; MuffinPuff</p>
+    </footer>
+  </body>
+</html>
